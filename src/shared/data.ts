@@ -464,6 +464,33 @@ export const CVData: CV = {
             imageSrc: "/skills/JS.png",
             type: "frontend",
             label: "JavaScript"
+        },
+        {
+            id: 33,
+            name: "Next.js",
+            level: "beginner",
+            keywords: ["Next.js", "React", "Frontend"],
+            imageSrc: "/skills/nextjs.png",
+            type: "frontend",
+            label: "Next.js"
+        },
+        {
+            id: 34,
+            name: "Express.js",
+            level: "beginner",
+            keywords: ["Express", "Node", "Backend"],
+            imageSrc: "/skills/expressjs.png",
+            type: "backend",
+            label: "Express"
+        },
+        {
+            id: 35,
+            name: "Node.js",
+            level: "beginner",
+            keywords: ["Express", "Node", "Backend"],
+            imageSrc: "/skills/nodejs.png",
+            type: "backend",
+            label: "Node"
         }
     ],
     projects: [
